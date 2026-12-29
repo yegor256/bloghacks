@@ -6,7 +6,7 @@
 source 'https://rubygems.org'
 
 gem 'github-pages', '233', group: :jekyll_plugins
-gem 'html-proofer', '5.2.3'
+gem 'html-proofer', '5.2.4'
 gem 'rake', '13.4.2'
 gem 'rubocop', '1.93.0'
 gem 'rubocop-factory_bot', '2.28.0'
